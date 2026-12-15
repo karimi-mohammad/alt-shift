@@ -33,14 +33,6 @@ python -m http.server 5173 --bind 127.0.0.1
 
 بعد برو به <http://127.0.0.1:5173>.
 
-## انتشار روی GitHub Pages
-
-ریپو باید **public** باشد (Pages روی حساب رایگان برای ریپوی خصوصی فعال نمی‌شود).
-
-1. در ریپو: **Settings → Pages → Build and deployment → Source** را روی **GitHub Actions** بگذار.
-2. هر push روی `main` با [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) سایت را می‌سازد و منتشر می‌کند.
-3. آدرس: `https://<username>.github.io/alt-shift/`
-
 ## تصمیم‌های نگاشت
 
 - **حروف بزرگ** (Caps Lock یا Shift عادتی) به همان حرف پایهٔ فارسی می‌روند: `SGH LNK` → سلام دنیا
@@ -56,7 +48,6 @@ python -m http.server 5173 --bind 127.0.0.1
 ```
 index.html            صفحه + منطق تبدیل (بدون هیچ وابستگی)
 fonts/                Vazirmatn (۴ وزن) و IBM Plex Mono (۲ وزن)، woff2 محلی
-.github/workflows/    انتشار خودکار روی GitHub Pages
 .claude/launch.json   پیش‌نمایش محلی
 ```
 
